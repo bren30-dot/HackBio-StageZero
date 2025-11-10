@@ -259,4 +259,4 @@ plt.title('F: Density Plot (Area Distribution)')
 
 # --- Show all plots ---
 plt.tight_layout()
-plt.show()
+plt.show() 
